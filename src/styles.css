@@ -5,16 +5,16 @@
   background: var(--background);
   color-scheme: dark;
   font-synthesis: none;
-  --background: #0b0d12;
-  --surface: #151923;
-  --raised: #202736;
-  --text: #f5f7fa;
-  --muted: #a8b3c4;
-  --line: #364154;
-  --accent: #7aa2ff;
-  --hover: #a3beff;
-  --accent-halo: rgb(122 162 255 / 25%);
-  --accent-subtle: rgb(122 162 255 / 10%);
+  --background: #101114;
+  --surface: #191b20;
+  --raised: #30343c;
+  --text: #f4f5f7;
+  --muted: #b4bac5;
+  --line: #30343c;
+  --accent: #5eead4;
+  --hover: #5eead4;
+  --accent-halo: rgb(94 234 212 / 25%);
+  --accent-subtle: rgb(94 234 212 / 10%);
   --width: 1240px;
 }
 * {
@@ -53,6 +53,7 @@ a {
   background: var(--accent);
 }
 p {
+  color: var(--muted);
   line-height: 1.75;
   margin: 0 0 1.1rem;
 }
@@ -173,6 +174,10 @@ main:focus {
   display: inline-flex;
   align-items: center;
   gap: 12px;
+  width: 112px;
+  height: 56px;
+  overflow: hidden;
+  justify-content: center;
   flex-shrink: 0;
   font-family: 'Space Grotesk', Arial, sans-serif;
   font-size: 1.05rem;
@@ -183,12 +188,10 @@ main:focus {
   text-decoration: none;
 }
 .wordmark img {
-  width: 88px;
-  height: 32px;
+  display: block;
+  width: 100%;
+  height: auto;
   flex-shrink: 0;
-}
-.wordmark span {
-  white-space: nowrap;
 }
 .navigation {
   display: flex;
@@ -308,7 +311,7 @@ main:focus {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  background: var(--background);
+  background: var(--surface);
   border: 1px solid var(--line);
   padding: 28px;
   transition:
@@ -494,7 +497,7 @@ main:focus {
 }
 .project-copy > .project-summary {
   font-size: 1rem;
-  color: var(--text);
+  color: var(--muted);
   line-height: 1.6;
 }
 .engineering-note {
@@ -1188,10 +1191,8 @@ button,
   .wordmark {
     font-size: 0.9rem;
     gap: 8px;
-  }
-  .wordmark img {
-    width: 66px;
-    height: 24px;
+    width: 112px;
+    height: 52px;
   }
 }
 @media (min-width: 761px) and (max-width: 1000px) {
@@ -1240,10 +1241,8 @@ button,
   .wordmark {
     font-size: 0.9rem;
     gap: 8px;
-  }
-  .wordmark img {
-    width: 66px;
-    height: 24px;
+    width: 100px;
+    height: 52px;
   }
 }
 @media (max-width: 380px) {
@@ -1255,10 +1254,8 @@ button,
   .wordmark {
     font-size: 0.7rem;
     gap: 6px;
-  }
-  .wordmark img {
-    width: 44px;
-    height: 16px;
+    width: 100px;
+    height: 48px;
   }
 }
 
@@ -1284,8 +1281,15 @@ button:disabled:active {
   align-items: center;
   min-height: 44px;
 }
+.footer-branding .footer-logo {
+  width: 216px;
+  height: 48px;
+  overflow: hidden;
+  justify-content: center;
+}
 .footer-branding img {
   display: block;
-  width: 66px;
-  height: 24px;
+  width: 100%;
+  height: auto;
+  flex-shrink: 0;
 }

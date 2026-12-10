@@ -212,11 +212,15 @@ export default function App() {
         </div>
         <div className="footer-bottom">
           <div className="footer-branding">
-            <a href="#top" aria-label="Jan Christopher Buen — back to top">
+            <a
+              className="footer-logo"
+              href="#top"
+              aria-label="Jan Christopher Buen — back to top"
+            >
               <img
-                src="/images/jcb-logo.svg"
-                width="66"
-                height="24"
+                src="/images/jcb-logo.png"
+                width="2172"
+                height="724"
                 alt=""
                 aria-hidden="true"
               />

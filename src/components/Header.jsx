@@ -79,17 +79,16 @@ export default function Header() {
       <div className="header-inner">
         <a
           className="wordmark"
-          href="#top"
-          aria-label="Jan Christopher Buen — back to top"
+          href="/"
+          aria-label="Jan Christopher Buen — Home"
         >
           <img
-            src="/images/jcb-logo.svg"
-            width="88"
-            height="32"
+            src="/images/jcb-monogram.png"
+            width="501"
+            height="151"
             alt=""
             aria-hidden="true"
           />
-          <span>Jan Christopher Buen</span>
         </a>
         <button
           ref={toggle}
