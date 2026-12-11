@@ -10,7 +10,7 @@ I built this website for [The Odin Project’s personal website assignment](http
 
 ## What you can explore
 
-- An introduction with equal-width content and portrait columns on desktop, stacked on mobile, plus direct work and résumé links. The navigation includes a prominent contact action, and About provides another link to the PDF résumé.
+- An introduction with a wider text column and a compact portrait on desktop, stacked on mobile, plus direct work and résumé links. The navigation includes a prominent contact action, and About provides another link to the PDF résumé.
 - **Commercial client work:** actual homepage screenshots accompany featured cards for Rossi Moves the East, Practical Exterior Maintenance, and Nexora Technologies. A “Show more client work” control reveals matching cards for Ironclad Sites and Paver Sealing Academy. Practical Exterior Maintenance is clearly identified as a redesign of an existing website.
 - **Services:** WordPress websites, redesign and maintenance, technical SEO setup, and custom web applications supported by personal-project examples.
 - **Personal full-stack projects:** Commonroom, Midnight Market, and Signal Post, with screenshots, features, engineering decisions, and live/source links.
