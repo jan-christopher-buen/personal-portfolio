@@ -252,6 +252,10 @@ main:focus {
 .hero h1 span {
   color: var(--accent);
 }
+.hero-tagline {
+  margin-top: 16px;
+  font-weight: 600;
+}
 .hero-description {
   font-size: 1.05rem;
   color: var(--muted);
