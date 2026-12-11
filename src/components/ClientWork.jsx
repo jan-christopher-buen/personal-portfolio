@@ -4,6 +4,18 @@ import { additionalClients, featuredClients } from '../data/clientWork.js'
 function ClientCard({ client }) {
   return (
     <article className="client-card">
+      {client.screenshot && (
+        <div className="client-preview">
+          <img
+            src={client.screenshot}
+            alt={`${client.name} homepage preview`}
+            width="960"
+            height="600"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      )}
       <p className="eyebrow">{client.category}</p>
       <h3>{client.name}</h3>
       <p className="client-summary">{client.description}</p>

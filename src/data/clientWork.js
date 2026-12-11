@@ -1,6 +1,7 @@
 const clients = [
   {
     name: 'Rossi Moves the East',
+    screenshot: '/images/clients/rossi-moves-the-east.jpg',
     category: 'Real estate',
     url: 'https://rossimovestheeast.com/',
     description:
@@ -11,6 +12,7 @@ const clients = [
   },
   {
     name: 'Ironclad Sites',
+    screenshot: '/images/clients/ironclad-sites.jpg',
     category: 'Web design & commerce',
     url: 'https://ironclad-sites.com/',
     description:
@@ -21,6 +23,7 @@ const clients = [
   },
   {
     name: 'Paver Sealing Academy',
+    screenshot: '/images/clients/paver-sealing-academy.jpg',
     category: 'Contractor training',
     url: 'https://paversealingacademy.com/',
     description:
@@ -32,6 +35,7 @@ const clients = [
 
   {
     name: 'Nexora Technologies',
+    screenshot: '/images/clients/nexora-technologies.jpg',
     category: 'Company website',
     description:
       'Built the company website from scratch and currently manage hosting.',
@@ -42,6 +46,7 @@ const clients = [
   },
   {
     name: 'Practical Exterior Maintenance',
+    screenshot: '/images/clients/practical-exterior-maintenance.jpg',
     category: 'Website redesign & local SEO',
     description:
       'Redesigned an existing exterior-maintenance website and currently manage its hosting.',
