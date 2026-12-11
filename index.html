@@ -16,7 +16,30 @@
       property="og:description"
       content="WordPress client websites, technical SEO, and full-stack JavaScript projects. Explore my contributions, engineering decisions, and source code."
     />
-    <meta name="twitter:card" content="summary" />
+    <meta
+      property="og:image"
+      content="https://janchristopherbuen.com/images/portfolio-social.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Jan Christopher Buen — Useful websites. Thoughtful implementation. WordPress, full-stack JavaScript, and technical SEO."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jan Christopher Buen | Web Developer" />
+    <meta
+      name="twitter:description"
+      content="WordPress client websites, technical SEO, and full-stack JavaScript projects. Explore my contributions, engineering decisions, and source code."
+    />
+    <meta
+      name="twitter:image"
+      content="https://janchristopherbuen.com/images/portfolio-social.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Jan Christopher Buen — Useful websites. Thoughtful implementation. WordPress, full-stack JavaScript, and technical SEO."
+    />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=mint-jcb" />
     <link
       rel="icon"
@@ -25,6 +48,47 @@
       href="/favicon.png?v=mint-jcb"
     />
     <title>Jan Christopher Buen | Web Developer</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "@id": "https://janchristopherbuen.com/#profile",
+            "url": "https://janchristopherbuen.com/",
+            "name": "Jan Christopher Buen | Web Developer",
+            "mainEntity": {
+              "@id": "https://janchristopherbuen.com/#person"
+            },
+            "isPartOf": {
+              "@id": "https://janchristopherbuen.com/#website"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://janchristopherbuen.com/#person",
+            "name": "Jan Christopher Buen",
+            "url": "https://janchristopherbuen.com/",
+            "jobTitle": "Web Developer | Local SEO",
+            "image": "https://janchristopherbuen.com/images/jan-christopher-buen-cutout-720.webp",
+            "sameAs": [
+              "https://github.com/jan-christopher-buen",
+              "https://www.linkedin.com/in/jan-christopher-buen-24715117a/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://janchristopherbuen.com/#website",
+            "url": "https://janchristopherbuen.com/",
+            "name": "Jan Christopher Buen \u2014 Developer Portfolio",
+            "publisher": {
+              "@id": "https://janchristopherbuen.com/#person"
+            },
+            "inLanguage": "en"
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

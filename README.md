@@ -36,16 +36,18 @@ npm run dev
 
 Open the local URL printed by Vite. No environment variables or credentials are required.
 
-| Command                | Purpose                                  |
-| ---------------------- | ---------------------------------------- |
-| `npm run dev`          | Start the development server             |
-| `npm run build`        | Create the production website in `dist/` |
-| `npm run preview`      | Preview the production build locally     |
-| `npm run lint`         | Check JavaScript and React rules         |
-| `npm run format`       | Format source and documentation          |
-| `npm run format:check` | Check formatting without changing files  |
+| Command                | Purpose                                     |
+| ---------------------- | ------------------------------------------- |
+| `npm run dev`          | Start the development server                |
+| `npm run build`        | Build and prerender the homepage in `dist/` |
+| `npm run preview`      | Preview the production build locally        |
+| `npm run lint`         | Check JavaScript and React rules            |
+| `npm run format`       | Format source and documentation             |
+| `npm run format:check` | Check formatting without changing files     |
 
 To preview a release build, run `npm run build` followed by `npm run preview`.
+
+The production build prerenders the existing React components into the homepage HTML, then hydrates the same component tree for navigation and interactive controls. No runtime server is required. The page includes canonical and social metadata, ProfilePage/Person and WebSite structured data, a homepage-only sitemap, and robots.txt. The hero portrait uses transparent responsive WebP images. A host-specific permanent redirect consolidates the legacy Vercel domain onto the canonical domain while preserving paths and query strings.
 
 ## Structure and customization
 

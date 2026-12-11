@@ -212,7 +212,7 @@ export default function App() {
         </div>
         <div className="footer-bottom">
           <div className="footer-branding">
-            <p>© {new Date().getFullYear()} Jan Christopher Buen</p>
+            <p>© {import.meta.env.VITE_COPYRIGHT_YEAR} Jan Christopher Buen</p>
           </div>
           <a href={`${profileUrl}/personal-portfolio`}>
             Source code <span aria-hidden="true">↗</span>
