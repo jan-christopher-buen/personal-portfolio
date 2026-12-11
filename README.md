@@ -23,7 +23,7 @@ The full-stack applications are personal learning projects, separate from the co
 
 ## Stack
 
-React, Vite, JavaScript, HTML, and plain CSS. ESLint checks the source and Prettier applies single quotes with no semicolons. There is no backend, database, analytics, or contact form for this website.
+React, Vite, JavaScript, HTML, and plain CSS. ESLint checks the source and Prettier applies single quotes with no semicolons. Google Analytics 4 measures website traffic through the Google tag. There is no backend, database, or contact form for this website.
 
 ## Run locally
 
