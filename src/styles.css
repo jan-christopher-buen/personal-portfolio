@@ -1300,20 +1300,3 @@ button:disabled:active {
   align-items: center;
   gap: 16px;
 }
-.footer-branding a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-}
-.footer-branding .footer-logo {
-  width: 216px;
-  height: 48px;
-  overflow: hidden;
-  justify-content: center;
-}
-.footer-branding img {
-  display: block;
-  width: 100%;
-  height: auto;
-  flex-shrink: 0;
-}
