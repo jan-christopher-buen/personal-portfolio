@@ -96,10 +96,11 @@ export default function App() {
               Open to projects &amp; work opportunities
             </p>
             <h1 id="intro-title">
-              Useful websites.
-              <br />
-              <span>Thoughtful implementation.</span>
+              WordPress &amp; <span>Full-Stack Web Developer</span>
             </h1>
+            <p className="hero-tagline">
+              Useful websites. Thoughtful implementation.
+            </p>
             <p className="hero-description">
               I build full-stack JavaScript applications and WordPress websites,
               bringing technical SEO and careful site maintenance into the same
